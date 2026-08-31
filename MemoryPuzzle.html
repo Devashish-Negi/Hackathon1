@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Puzzle</title>
+    <link rel="stylesheet" href="MemoryPuzzle.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <main>
+        <h1 style="color: white;">Memory Puzzle</h1>
+        <br/>
+        <p style="color: white;">Welcome to the Memory Puzzle game! Click on the cards to reveal them and find matching pairs.</p>
+        <br/>
+        <div class="flex">
+            <div>GamesPlayed:<span id="games-played">0</span></div>
+            <div>GamesWon:<span id="games-won">0</span></div>
+            <div>BestTime:<span id="best-time">1000</span></div>
+            <div>LowestMoves:<span id="lowest-moves">100</span></div>
+        </div>
+        <div id="score">
+            <div>Moves: <span id="moves">0</span></div>
+            <div>Time: <span id="time-minutes">00</span>:<span id="time-seconds">00</span></div>
+        </div>
+        <div id="game-board">
+            <!-- Game cards will be dynamically generated here -->
+        </div>
+        <div id="button-div">
+            <button id="restart">Restart</button>
+        </div>
+    </main>
+    <script src="MemoryPuzzle.js"></script>
+</body>
+</html>
